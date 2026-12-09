@@ -1,6 +1,6 @@
 cask "diktafon" do
-  version "0.6.1"
-  sha256 "0ae4fa942399b051306b34cb777bbd4c0a4d4b2f760be5fd58995acb0c1d7a8e"
+  version "0.6.2"
+  sha256 "fa9386f759fbe70fc7c94ec18a737874d334cc0d0b8fcc1f63759ddce15d1f24"
 
   url "https://github.com/infomiho/diktafon/releases/download/v#{version}/diktafon-#{version}-macOS-arm64.dmg"
   name "diktafon"
