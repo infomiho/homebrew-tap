@@ -1,6 +1,6 @@
 cask "snimach" do
-  version "0.1.4"
-  sha256 "e90f80bd32a8464d6d3d3bfaac118afc5a215c48c58d1b1f58d6924b69ce17da"
+  version "0.1.5"
+  sha256 "d8d2a146c74a1157df1e573ac4b435b81b3c50b1b2c614925d39107011d4afc6"
 
   url "https://github.com/infomiho/snimach/releases/download/v#{version}/Snimach-#{version}-macOS-arm64.dmg"
   name "Snimach"
